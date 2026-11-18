@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<module external.system.id="pyproject.toml" type="PYTHON_MODULE" version="4">
+  <component name="NewModuleRootManager">
+    <content url="file://$MODULE_DIR$/StarterCode">
+      <sourceFolder url="file://$MODULE_DIR$/StarterCode/src" />
+      <excludeFolder url="file://$MODULE_DIR$/StarterCode/.venv" />
+    </content>
+    <orderEntry type="jdk" jdkName="~/Documents/Work/Projects/Scaler_Practice/FDECourse/Python6/StarterCode/.venv" jdkType="Python SDK" />
+    <orderEntry type="sourceFolder" forTests="false" />
+  </component>
+</module>
