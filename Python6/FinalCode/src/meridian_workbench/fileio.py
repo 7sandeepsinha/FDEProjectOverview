@@ -30,11 +30,18 @@ def atomic_write(path: Path, *, newline: str | None = None) -> Iterator[IO[str]]
 
     If the block raises, the temporary file is removed and the old `path` is left untouched.
     """
-    path.parent.mkdir(parents=True, exist_ok=True)
-    temp = path.with_name(path.name + ".tmp")
+    path.parent.mkdir(parents=True, exist_ok=True) # make sure folder exists
+    temp = path.with_name(path.name + ".tmp") # temp file with .tmp extension -> reports.json becomes reports.json.tmp
     try:
         with open(temp, "w", newline=newline, encoding="utf-8") as f:
             yield f
-        os.replace(temp, path)  # reached only when the block ended without an error
+        os.replace(temp, path)  # reached only when the block ended without an error -> after successfully writing into the temp file, make this temp file as the new actual file
     finally:
         temp.unlink(missing_ok=True)  # after a successful rename there is nothing left to remove
+
+# atomic - 0/1
+
+# with timer("copy"):
+#     with open("in.txt") as src:
+#         with open("out.txt", "w") as dst:
+#             dst.write(src.read())
