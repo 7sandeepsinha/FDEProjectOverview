@@ -1,0 +1,14 @@
+-e .
+python-dotenv==1.0.1
+anthropic==1.15.0
+pydantic==2.9.2
+streamlit==1.40.2
+ruff==0.6.9
+mypy==1.11.2
+pytest==8.3.3
+tenacity==9.2.1
+hypothesis==6.115.0
+pyspark==4.0.1
+pyarrow==18.1.0
+pandas==2.2.3
+numpy==2.1.3

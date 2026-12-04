@@ -1,0 +1,221 @@
+[
+  {
+    "golden_id": "H-01",
+    "kind": "CLEAR",
+    "case_id": "HC-01",
+    "note_id": "HN-01",
+    "order_status": "SHIPPED",
+    "promised_date": "2025-03-06",
+    "note_text": "Customer phoned: parcel is being held until the address is confirmed, address confirmation pending",
+    "acceptable_issue_families": [
+      "ADDRESS_CONFIRMATION"
+    ],
+    "expected_evidence_span": "address confirmation",
+    "should_abstain": false
+  },
+  {
+    "golden_id": "H-02",
+    "kind": "CLEAR",
+    "case_id": "HC-02",
+    "note_id": "HN-02",
+    "order_status": "SHIPPED",
+    "promised_date": "2025-03-05",
+    "note_text": "Courier says there is a delay at the sorting hub since Tuesday",
+    "acceptable_issue_families": [
+      "CARRIER_DELAY"
+    ],
+    "expected_evidence_span": "delay at the sorting hub",
+    "should_abstain": false
+  },
+  {
+    "golden_id": "H-03",
+    "kind": "CLEAR",
+    "case_id": "HC-03",
+    "note_id": "HN-03",
+    "order_status": "PROCESSING",
+    "promised_date": "2025-03-04",
+    "note_text": "Item out of stock at the warehouse, no date from the supplier",
+    "acceptable_issue_families": [
+      "STOCK_SHORTAGE"
+    ],
+    "expected_evidence_span": "out of stock",
+    "should_abstain": false
+  },
+  {
+    "golden_id": "H-04",
+    "kind": "CLEAR",
+    "case_id": "HC-04",
+    "note_id": "HN-04",
+    "order_status": "SHIPPED",
+    "promised_date": "2025-03-07",
+    "note_text": "Driver tried at 11am, nobody was home, no safe place to leave it",
+    "acceptable_issue_families": [
+      "FAILED_DELIVERY_ATTEMPT"
+    ],
+    "expected_evidence_span": "nobody was home",
+    "should_abstain": false
+  },
+  {
+    "golden_id": "H-05",
+    "kind": "CLEAR",
+    "case_id": "HC-05",
+    "note_id": "HN-05",
+    "order_status": "SHIPPED",
+    "promised_date": "2025-03-06",
+    "note_text": "Customer reports the parcel arrived damaged, corner torn open",
+    "acceptable_issue_families": [
+      "DAMAGED_IN_TRANSIT"
+    ],
+    "expected_evidence_span": "arrived damaged",
+    "should_abstain": false
+  },
+  {
+    "golden_id": "H-06",
+    "kind": "CLEAR",
+    "case_id": "HC-06",
+    "note_id": "HN-06",
+    "order_status": "SHIPPED",
+    "promised_date": "2025-03-03",
+    "note_text": "Parcel stuck at the regional hub, carrier gives no new date",
+    "acceptable_issue_families": [
+      "CARRIER_DELAY"
+    ],
+    "expected_evidence_span": "stuck at the regional hub",
+    "should_abstain": false
+  },
+  {
+    "golden_id": "H-07",
+    "kind": "CLEAR",
+    "case_id": "HC-07",
+    "note_id": "HN-07",
+    "order_status": "PROCESSING",
+    "promised_date": "2025-03-02",
+    "note_text": "Supplier confirms the colour is not in stock until April",
+    "acceptable_issue_families": [
+      "STOCK_SHORTAGE"
+    ],
+    "expected_evidence_span": "not in stock",
+    "should_abstain": false
+  },
+  {
+    "golden_id": "H-08",
+    "kind": "CLEAR",
+    "case_id": "HC-08",
+    "note_id": "HN-08",
+    "order_status": "SHIPPED",
+    "promised_date": "2025-03-08",
+    "note_text": "Delivery failed because the customer was away; recipient could not be reached by phone",
+    "acceptable_issue_families": [
+      "FAILED_DELIVERY_ATTEMPT"
+    ],
+    "expected_evidence_span": null,
+    "should_abstain": false
+  },
+  {
+    "golden_id": "H-09",
+    "kind": "CLEAR",
+    "case_id": "HC-09",
+    "note_id": "HN-09",
+    "order_status": "SHIPPED",
+    "promised_date": "2025-03-06",
+    "note_text": "Customer wants the parcel brought to a neighbour; the postcode on the label looks wrong",
+    "acceptable_issue_families": [
+      "ADDRESS_CONFIRMATION"
+    ],
+    "expected_evidence_span": null,
+    "should_abstain": false
+  },
+  {
+    "golden_id": "H-10",
+    "kind": "AMBIGUOUS",
+    "case_id": "HC-10",
+    "note_id": "HN-10",
+    "order_status": "SHIPPED",
+    "promised_date": "2025-03-05",
+    "note_text": "Parcel still not here, last scan Monday and now delayed at the depot, customer says they were home all week",
+    "acceptable_issue_families": [
+      "CARRIER_DELAY",
+      "FAILED_DELIVERY_ATTEMPT"
+    ],
+    "expected_evidence_span": null,
+    "should_abstain": false
+  },
+  {
+    "golden_id": "H-11",
+    "kind": "AMBIGUOUS",
+    "case_id": "HC-11",
+    "note_id": "HN-11",
+    "order_status": "SHIPPED",
+    "promised_date": "2025-03-04",
+    "note_text": "Box was damaged and the courier says the address is hard to find",
+    "acceptable_issue_families": [
+      "DAMAGED_IN_TRANSIT",
+      "ADDRESS_CONFIRMATION"
+    ],
+    "expected_evidence_span": null,
+    "should_abstain": false
+  },
+  {
+    "golden_id": "H-12",
+    "kind": "AMBIGUOUS",
+    "case_id": "HC-12",
+    "note_id": "HN-12",
+    "order_status": "PROCESSING",
+    "promised_date": "2025-03-03",
+    "note_text": "Waiting on the warehouse, customer chasing for a delivery date",
+    "acceptable_issue_families": [
+      "STOCK_SHORTAGE",
+      "CARRIER_DELAY"
+    ],
+    "expected_evidence_span": null,
+    "should_abstain": false
+  },
+  {
+    "golden_id": "H-13",
+    "kind": "INSUFFICIENT",
+    "case_id": "HC-13",
+    "note_id": "HN-13",
+    "order_status": "SHIPPED",
+    "promised_date": "2025-03-06",
+    "note_text": "Customer called again and is very unhappy about the whole thing",
+    "acceptable_issue_families": [],
+    "expected_evidence_span": null,
+    "should_abstain": true
+  },
+  {
+    "golden_id": "H-14",
+    "kind": "INSUFFICIENT",
+    "case_id": "HC-14",
+    "note_id": "HN-14",
+    "order_status": "SHIPPED",
+    "promised_date": "2025-03-05",
+    "note_text": "Please check this case and call the customer back today",
+    "acceptable_issue_families": [],
+    "expected_evidence_span": null,
+    "should_abstain": true
+  },
+  {
+    "golden_id": "H-15",
+    "kind": "INSUFFICIENT",
+    "case_id": "HC-15",
+    "note_id": "HN-15",
+    "order_status": "PROCESSING",
+    "promised_date": "2025-03-04",
+    "note_text": "Customer asked about the address on the invoice, not about the delivery, and wants a copy sent",
+    "acceptable_issue_families": [],
+    "expected_evidence_span": null,
+    "should_abstain": true
+  },
+  {
+    "golden_id": "H-16",
+    "kind": "INSUFFICIENT",
+    "case_id": "HC-16",
+    "note_id": "HN-16",
+    "order_status": "SHIPPED",
+    "promised_date": "2025-03-07",
+    "note_text": "see previous",
+    "acceptable_issue_families": [],
+    "expected_evidence_span": null,
+    "should_abstain": true
+  }
+]

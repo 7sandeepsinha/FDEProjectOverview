@@ -1,0 +1,18 @@
+# Teaching assumption, NOT a quote. These numbers are made up to show the arithmetic.
+# Before you use any cost figure for a real decision, copy the current numbers from the
+# provider's price page and change as_of to the date you checked.
+as_of = "2026-11-04"
+currency = "USD"
+
+[models."claude-haiku-5-5"]
+input_per_million_tokens = 1.00
+output_per_million_tokens = 5.00
+
+# Two SIMULATED vendors (vendor_sim.py). Made-up numbers, for the arithmetic of a comparison only.
+[models."northwind-lite"]
+input_per_million_tokens = 0.30
+output_per_million_tokens = 1.50
+
+[models."northwind-pro"]
+input_per_million_tokens = 3.00
+output_per_million_tokens = 15.00

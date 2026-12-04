@@ -1,0 +1,95 @@
+{
+  "ai": {
+    "input_tokens": 0,
+    "mode": "recorded",
+    "model": "claude-haiku-5-5",
+    "output_tokens": 0,
+    "prompt_version": "v2",
+    "review_required": 2,
+    "status_counts": {
+      "ABSTAINED": 1,
+      "OK": 2
+    }
+  },
+  "attempt_id": "3ed9972c-e443-4097-b1d0-c860f272e800",
+  "batch_date": "2025-03-10",
+  "batch_id": "B-866dbbe0ca3e",
+  "cases": [
+    {
+      "case_id": "C-1002",
+      "days_overdue": 3,
+      "issue_family": "ADDRESS_CONFIRMATION",
+      "reason": "OVERDUE_NOT_CLOSED",
+      "review_required": false,
+      "suggestion_status": "OK"
+    },
+    {
+      "case_id": "C-1004",
+      "days_overdue": 2,
+      "issue_family": null,
+      "reason": "OVERDUE_NOT_CLOSED",
+      "review_required": null,
+      "suggestion_status": null
+    },
+    {
+      "case_id": "C-1005",
+      "days_overdue": 4,
+      "issue_family": null,
+      "reason": "OVERDUE_NOT_CLOSED",
+      "review_required": true,
+      "suggestion_status": "ABSTAINED"
+    },
+    {
+      "case_id": "C-1006",
+      "days_overdue": 2,
+      "issue_family": "FAILED_DELIVERY_ATTEMPT",
+      "reason": "OVERDUE_NOT_CLOSED",
+      "review_required": true,
+      "suggestion_status": "OK"
+    }
+  ],
+  "cases_total": 7,
+  "counts": {
+    "abstained": 1,
+    "accepted": 7,
+    "failed": 0,
+    "incomplete": 1,
+    "quarantined": 0,
+    "suggested": 2
+  },
+  "files": [
+    {
+      "accepted": 7,
+      "input_rows": 7,
+      "quarantined": 0,
+      "source": "cases.csv"
+    },
+    {
+      "accepted": 3,
+      "input_rows": 3,
+      "quarantined": 0,
+      "source": "notes.json"
+    },
+    {
+      "accepted": 5,
+      "input_rows": 5,
+      "quarantined": 0,
+      "source": "shipments.csv"
+    },
+    {
+      "accepted": 7,
+      "input_rows": 7,
+      "quarantined": 0,
+      "source": "inventory.csv"
+    }
+  ],
+  "freshness": {
+    "age_days": 1,
+    "limit_days": 14,
+    "newest_scan": "2025-03-09",
+    "status": "FRESH"
+  },
+  "needs_attention": 4,
+  "outcome": "COMPLETED",
+  "quarantine_by_category": {}
+}

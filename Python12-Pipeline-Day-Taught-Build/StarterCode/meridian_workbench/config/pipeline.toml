@@ -1,0 +1,31 @@
+# Pipeline Day (Class 12): what one batch run is allowed to read, what it must prove, where it writes.
+# Business rules do not live here. Every number below is a threshold written BEFORE the run.
+
+[inputs]
+# Folder with cases.csv, notes.json and shipments.csv. Override with --data.
+data_dir = "fixtures/batch_b12"
+# The old system's Parquet file. Optional: the job runs without it, and says so.
+history = "history/cases_2024.parquet"
+# A required source that is missing stops the job before Spark reads anything.
+required = ["cases.csv", "notes.json", "shipments.csv"]
+
+[outputs]
+root = "outputs/pipeline"
+
+[quality]
+# Block (the batch halts): a source with a larger share of quarantined rows than this.
+max_quarantine_share = 0.05
+# Block: rows after the joins divided by rows before them. 1.0 means no row was multiplied.
+max_join_amplification = 1.0
+# Warn: share of flagged cases that have a shipment row at all (completeness).
+min_shipment_coverage = 0.80
+# Warn: share of flagged cases whose shipment scan is older than max_scan_age_days (freshness).
+max_stale_share = 0.30
+# Shipment states that keep a case away from the model. The case stays in the curated table.
+hold_shipment_states = ["STALE"]
+# A shipment scan older than this many days is STALE.
+max_scan_age_days = 14
+
+[candidates]
+min_note_words = 3
+max_candidates = 200

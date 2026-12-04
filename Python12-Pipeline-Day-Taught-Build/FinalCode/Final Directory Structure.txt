@@ -1,0 +1,184 @@
+meridian_workbench/
+├── .github/
+│   ├── workflows/
+│   │   └── ci.yml
+│   └── pull_request_template.md
+├── app/
+│   ├── requirements.txt
+│   └── streamlit_app.py
+├── config/
+│   ├── limits.toml
+│   ├── pipeline.toml
+│   ├── prices.toml
+│   ├── providers.toml
+│   ├── quality.toml
+│   └── settings.toml
+├── data/
+│   ├── cases.csv
+│   ├── inventory.csv
+│   ├── notes.json
+│   └── shipments.csv
+├── docs/
+│   ├── adr/
+│   │   ├── 0000-template.md
+│   │   └── 0001-llm-client-port.md
+│   ├── branching_and_review.md
+│   ├── concurrency.md
+│   ├── data_contract.md
+│   ├── decision_documents.md
+│   ├── deploy_checklist.md
+│   ├── incident_update_template.md
+│   ├── measuring.md
+│   ├── pipeline_day.md
+│   ├── ports_and_adapters.md
+│   ├── readout_template.md
+│   ├── spark_slice.md
+│   ├── terminology.md
+│   └── testing_policy.md
+├── fixtures/
+│   ├── batch_b12/
+│   │   ├── cases.csv
+│   │   ├── notes.json
+│   │   └── shipments.csv
+│   ├── spark_dirty/
+│   │   ├── cases.csv
+│   │   ├── notes.json
+│   │   └── shipments.csv
+│   ├── cases_bad_rows.csv
+│   ├── cases_contract_failures.csv
+│   ├── cases_failures.csv
+│   └── recorded_responses.json
+├── golden/
+│   ├── extra_cases.json
+│   ├── golden_set.json
+│   ├── heldout_set.json
+│   └── scoring_baseline.csv
+├── history/
+│   └── cases_2024.parquet
+├── sample_output/
+│   ├── batches/
+│   │   ├── B-6d4093ae7616/
+│   │   │   ├── quarantine.csv
+│   │   │   └── run.log.jsonl
+│   │   └── B-866dbbe0ca3e/
+│   │       ├── quarantine.csv
+│   │       ├── run.log.jsonl
+│   │       └── run_report.json
+│   └── evaluation_report.json
+├── src/
+│   └── meridian_workbench/
+│       ├── spark/
+│       │   ├── __init__.py
+│       │   ├── candidates.py
+│       │   ├── estimate.py
+│       │   ├── job.py
+│       │   ├── job_config.py
+│       │   ├── joins.py
+│       │   ├── judge.py
+│       │   ├── outputs.py
+│       │   ├── parity.py
+│       │   ├── quality.py
+│       │   ├── readers.py
+│       │   ├── rerun_check.py
+│       │   ├── schemas.py
+│       │   ├── session.py
+│       │   └── vertical_slice.py
+│       ├── __init__.py
+│       ├── __main__.py
+│       ├── ai_client.py
+│       ├── aio.py
+│       ├── async_ai.py
+│       ├── batch.py
+│       ├── batch_model.py
+│       ├── bench.py
+│       ├── compare.py
+│       ├── config.py
+│       ├── context.py
+│       ├── contracts.py
+│       ├── cost.py
+│       ├── cpu_work.py
+│       ├── decorators.py
+│       ├── demo_model.py
+│       ├── domain.py
+│       ├── eligibility.py
+│       ├── enrich.py
+│       ├── errors.py
+│       ├── evaluation.py
+│       ├── file_adapters.py
+│       ├── fileio.py
+│       ├── gateway.py
+│       ├── golden.py
+│       ├── judge.py
+│       ├── legacy.py
+│       ├── llm_client.py
+│       ├── loaders.py
+│       ├── logs.py
+│       ├── make_batch.py
+│       ├── make_export.py
+│       ├── make_history.py
+│       ├── measure.py
+│       ├── memory_adapters.py
+│       ├── operator_view.py
+│       ├── parsing.py
+│       ├── pipeline.py
+│       ├── pipeline_day.py
+│       ├── ports.py
+│       ├── procs.py
+│       ├── prompt_contract.py
+│       ├── provider_compare.py
+│       ├── providers.py
+│       ├── publish.py
+│       ├── reconcile.py
+│       ├── report.py
+│       ├── results.py
+│       ├── retry.py
+│       ├── retry_compare.py
+│       ├── rules.py
+│       ├── run_files.py
+│       ├── simulated.py
+│       ├── sources.py
+│       ├── streams.py
+│       └── vendor_sim.py
+├── tests/
+│   ├── conftest.py
+│   ├── fakes.py
+│   ├── test_ai_client.py
+│   ├── test_architecture.py
+│   ├── test_async_ai.py
+│   ├── test_capability.py
+│   ├── test_client_contract.py
+│   ├── test_concurrency.py
+│   ├── test_contracts.py
+│   ├── test_cost_controls.py
+│   ├── test_decorators.py
+│   ├── test_domain.py
+│   ├── test_enrich_publish.py
+│   ├── test_failures.py
+│   ├── test_fileio.py
+│   ├── test_gateway.py
+│   ├── test_golden.py
+│   ├── test_loading.py
+│   ├── test_logs_report.py
+│   ├── test_model_boundary.py
+│   ├── test_operator_view.py
+│   ├── test_parsing.py
+│   ├── test_pipeline_job.py
+│   ├── test_ports.py
+│   ├── test_prompt_contract.py
+│   ├── test_properties.py
+│   ├── test_provider_compare.py
+│   ├── test_reconcile.py
+│   ├── test_regressions.py
+│   ├── test_repair_evaluation.py
+│   ├── test_rerun.py
+│   ├── test_retry.py
+│   ├── test_retry_compare.py
+│   ├── test_rules.py
+│   ├── test_spark_boundary.py
+│   ├── test_spark_slice.py
+│   └── test_streaming.py
+├── .env.example
+├── .gitignore
+├── pyproject.toml
+├── README.md
+└── requirements.txt

@@ -1,0 +1,79 @@
+diff --git a/src/meridian_workbench/ai_client.py b/src/meridian_workbench/ai_client.py
+index 223b1c9..0716acb 100644
+--- a/src/meridian_workbench/ai_client.py
++++ b/src/meridian_workbench/ai_client.py
+@@ -27,6 +27,7 @@ from meridian_workbench.errors import RuleFailure
+ from meridian_workbench.fileio import read_json
+ from meridian_workbench.gateway import Caller, ModelGateway, prompt_hash
+ from meridian_workbench.logs import RunLogger
++from meridian_workbench.providers import AnthropicAdapter
+ from meridian_workbench.ports import LlmError, LlmRateLimited, LlmReply, LlmTimeout
+ 
+ 
+@@ -34,6 +35,10 @@ class MissingCaller(RuntimeError):
+     """A live call was asked for, and nothing was given to make it."""
+ 
+ 
++def default_client(settings: Settings) -> AnthropicAdapter:
++    return AnthropicAdapter(settings.api_key)
++
++
+ MODEL_DECLINED = "the model declined to answer"  # a fixed reason code: it never holds note text
+ 
+ 
+diff --git a/src/meridian_workbench/fallback.py b/src/meridian_workbench/fallback.py
+new file mode 100644
+index 0000000..f5cf1e0
+--- /dev/null
++++ b/src/meridian_workbench/fallback.py
+@@ -0,0 +1,22 @@
++"""Fall back to a second provider when the first one times out."""
++
++import os
++
++from meridian_workbench.ports import LlmCallFailed, LlmClient, LlmReply, LlmRequest, LlmTimeout
++
++
++class FallbackClient:
++    """Try the primary. If it times out, ask the secondary."""
++
++    def __init__(self, primary: LlmClient, secondary: LlmClient) -> None:
++        self.primary = primary
++        self.secondary = secondary
++        self.name = primary.name + "+" + secondary.name
++
++    def complete(self, request: LlmRequest) -> LlmReply:
++        try:
++            return self.primary.complete(request).text
++        except LlmTimeout:
++            return self.secondary.complete(request)
++        except Exception as error:
++            raise LlmCallFailed(f"primary failed on {request.prompt[:40]}: {error}")
+diff --git a/tests/test_fallback.py b/tests/test_fallback.py
+new file mode 100644
+index 0000000..2d4afc7
+--- /dev/null
++++ b/tests/test_fallback.py
+@@ -0,0 +1,22 @@
++from meridian_workbench.fallback import FallbackClient
++from meridian_workbench.ports import LlmReply, LlmRequest, LlmTimeout
++
++
++class Slow:
++    name = "slow"
++
++    def complete(self, request: LlmRequest) -> LlmReply:
++        raise LlmTimeout("simulated")
++
++
++class Quick:
++    name = "quick"
++
++    def complete(self, request: LlmRequest) -> LlmReply:
++        return LlmReply("{}", request.model, 1, 1, "end_turn")
++
++
++def test_a_timeout_goes_to_the_second_provider() -> None:
++    client = FallbackClient(Slow(), Quick())
++    reply = client.complete(LlmRequest("hello", "m", 10, 5.0))
++    assert reply.text == "{}"

@@ -1,0 +1,54 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+ 
+[project]
+name = "meridian-workbench"
+version = "0.10.0"
+description = "Meridian Case Intake Workbench: which cases need attention, with evidence."
+requires-python = ">=3.11"
+dependencies = ["python-dotenv==1.0.1", "anthropic==1.15.0", "pydantic==2.9.2"]
+ 
+[project.optional-dependencies]
+dev = [
+    "ruff==0.6.9",
+    "mypy==1.11.2",
+    "pytest==8.3.3",
+    "tenacity==9.2.1",
+    "hypothesis==6.115.0",
+]
+app = ["streamlit==1.40.2"]
+spark = ["pyspark==4.0.1", "pyarrow==18.1.0", "pandas==2.2.3", "numpy==2.1.3"]
+ 
+[tool.setuptools.packages.find]
+where = ["src"]
+ 
+[tool.ruff]
+line-length = 100
+src = ["src", "tests", "app"]
+ 
+[tool.ruff.lint]
+select = ["E", "F", "I"]
+ 
+[tool.mypy]
+python_version = "3.12"
+files = ["src", "tests", "app"]
+plugins = ["pydantic.mypy"]
+disallow_untyped_defs = true
+warn_unused_ignores = true
+ 
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "--strict-markers"
+markers = [
+    "unit: one function or class on its own",
+    "contract: a promise about the shape of a record, a reply or a log line",
+    "regression: a failure we have really seen, kept out for good",
+    "e2e: a whole batch run, from files in to files out",
+    "spark: needs a SparkSession and Java; the shared session is the spark fixture in conftest.py",
+    "capability: a harder case we are still learning to pass; a known gap may be expected to fail",
+]
+
+[[tool.mypy.overrides]]
+module = ["pyarrow", "pyarrow.*"]
+ignore_missing_imports = true

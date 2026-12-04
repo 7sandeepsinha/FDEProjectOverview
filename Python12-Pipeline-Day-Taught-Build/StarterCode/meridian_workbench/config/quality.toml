@@ -1,0 +1,13 @@
+# The publish gate (Class 12). Written before anyone looked at a held-out result.
+# The held-out set is golden/heldout_set.json: notes that no prompt, rule or threshold was tuned on.
+[ai_gate]
+min_structural_validity = 0.95   # replies with the right shape, out of all calls
+min_grounded = 1.00              # of the answers given, every quote must be in the note
+min_category_correct = 0.80      # answers in an acceptable issue family
+min_abstention_correct = 0.80    # stops when it should, answers when it should
+
+[run_gate]
+# Review status: a run whose share of suggestions that need a human is above this is not published.
+max_review_share = 0.30
+# A run that costs more than this (simulated tokens at the dated price table) is not published.
+max_run_cost_usd = 1.00

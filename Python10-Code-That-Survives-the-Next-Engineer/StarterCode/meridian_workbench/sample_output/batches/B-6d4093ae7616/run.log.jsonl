@@ -1,0 +1,1 @@
+{"attempt_id": "4660c05a-1817-451e-9ec4-a9b9102490a5", "batch_id": "B-6d4093ae7616", "counts": null, "detail": "cases.csv: 3 of 6 rows (50%) were quarantined; the limit is 5%", "latency_ms": null, "source": null, "status": "HALTED", "step": "halt", "ts": "2026-10-29T08:22:24+00:00", "usage": null}

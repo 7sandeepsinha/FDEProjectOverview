@@ -1,0 +1,10 @@
+# Teaching assumption, NOT a quote. This is the limit of the SIMULATED provider in simulated.py.
+# A real provider states its limits per minute (requests and tokens), per account and per model.
+# Before you size a real run, copy the current numbers from your provider's limits page and
+# change as_of to the date you checked.
+as_of = "2026-11-11"
+
+[models."claude-haiku-5-5"]
+# The simulated model answers about 25 times faster than a real one, so this per-second limit
+# is also scaled up. The shape of the problem is real; the numbers are a classroom size.
+requests_per_second = 100

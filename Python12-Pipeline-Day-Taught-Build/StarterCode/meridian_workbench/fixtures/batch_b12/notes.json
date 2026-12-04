@@ -1,0 +1,1557 @@
+[
+ {
+  "note_id": "N-0-0",
+  "case_id": "C-2000",
+  "text": "Held at depot awaiting address confirmation"
+ },
+ {
+  "note_id": "N-0-1",
+  "case_id": "C-2000",
+  "text": "Courier could not find the flat number, address needs to be confirmed with the customer"
+ },
+ {
+  "note_id": "N-0-2",
+  "case_id": "C-2000",
+  "text": "see previous"
+ },
+ {
+  "note_id": "N-1-0",
+  "case_id": "C-2001",
+  "text": "Carrier reports a delay at the sorting hub"
+ },
+ {
+  "note_id": "N-3-0",
+  "case_id": "C-2003",
+  "text": "Customer was not home, card left at the door"
+ },
+ {
+  "note_id": "N-4-0",
+  "case_id": "C-2004",
+  "text": "Out of stock until next week"
+ },
+ {
+  "note_id": "N-6-0",
+  "case_id": "C-2006",
+  "text": "Parcel stuck at the regional hub, carrier says two more days"
+ },
+ {
+  "note_id": "N-7-0",
+  "case_id": "C-2007",
+  "text": "Customer sent a photo, the box was crushed and the lamp inside is broken"
+ },
+ {
+  "note_id": "N-9-0",
+  "case_id": "C-2009",
+  "text": "Warehouse says the item is out of stock, restock expected on Friday"
+ },
+ {
+  "note_id": "N-10-0",
+  "case_id": "C-2010",
+  "text": "Customer called again and is very unhappy about the whole thing"
+ },
+ {
+  "note_id": "N-12-0",
+  "case_id": "C-2012",
+  "text": "Held at depot awaiting address confirmation"
+ },
+ {
+  "note_id": "N-13-0",
+  "case_id": "C-2013",
+  "text": "Carrier reports a delay at the sorting hub"
+ },
+ {
+  "note_id": "N-15-0",
+  "case_id": "C-2015",
+  "text": "Customer was not home, card left at the door"
+ },
+ {
+  "note_id": "N-16-0",
+  "case_id": "C-2016",
+  "text": "Out of stock until next week"
+ },
+ {
+  "note_id": "N-18-0",
+  "case_id": "C-2018",
+  "text": "Parcel stuck at the regional hub, carrier says two more days"
+ },
+ {
+  "note_id": "N-19-0",
+  "case_id": "C-2019",
+  "text": "Customer sent a photo, the box was crushed and the lamp inside is broken"
+ },
+ {
+  "note_id": "N-21-0",
+  "case_id": "C-2021",
+  "text": "Warehouse says the item is out of stock, restock expected on Friday"
+ },
+ {
+  "note_id": "N-22-0",
+  "case_id": "C-2022",
+  "text": "Customer called again and is very unhappy about the whole thing"
+ },
+ {
+  "note_id": "N-22-1",
+  "case_id": "C-2022",
+  "text": "Customer was not home, card left at the door"
+ },
+ {
+  "note_id": "N-24-0",
+  "case_id": "C-2024",
+  "text": "Held at depot awaiting address confirmation"
+ },
+ {
+  "note_id": "N-25-0",
+  "case_id": "C-2025",
+  "text": "Carrier reports a delay at the sorting hub"
+ },
+ {
+  "note_id": "N-27-0",
+  "case_id": "C-2027",
+  "text": "Customer was not home, card left at the door"
+ },
+ {
+  "note_id": "N-28-0",
+  "case_id": "C-2028",
+  "text": "Out of stock until next week"
+ },
+ {
+  "note_id": "N-30-0",
+  "case_id": "C-2030",
+  "text": "Parcel stuck at the regional hub, carrier says two more days"
+ },
+ {
+  "note_id": "N-31-0",
+  "case_id": "C-2031",
+  "text": "Customer sent a photo, the box was crushed and the lamp inside is broken"
+ },
+ {
+  "note_id": "N-33-0",
+  "case_id": "C-2033",
+  "text": "Warehouse says the item is out of stock, restock expected on Friday"
+ },
+ {
+  "note_id": "N-33-1",
+  "case_id": "C-2033",
+  "text": "Parcel arrived damaged and the box was crushed"
+ },
+ {
+  "note_id": "N-33-2",
+  "case_id": "C-2033",
+  "text": "Customer sent a photo, the box was crushed and the lamp inside is broken"
+ },
+ {
+  "note_id": "N-34-0",
+  "case_id": "C-2034",
+  "text": "no reply"
+ },
+ {
+  "note_id": "N-36-0",
+  "case_id": "C-2036",
+  "text": "Held at depot awaiting address confirmation"
+ },
+ {
+  "note_id": "N-37-0",
+  "case_id": "C-2037",
+  "text": "Carrier reports a delay at the sorting hub"
+ },
+ {
+  "note_id": "N-39-0",
+  "case_id": "C-2039",
+  "text": "Customer was not home, card left at the door"
+ },
+ {
+  "note_id": "N-40-0",
+  "case_id": "C-2040",
+  "text": "Out of stock until next week"
+ },
+ {
+  "note_id": "N-42-0",
+  "case_id": "C-2042",
+  "text": "Parcel stuck at the regional hub, carrier says two more days"
+ },
+ {
+  "note_id": "N-43-0",
+  "case_id": "C-2043",
+  "text": "Customer sent a photo, the box was crushed and the lamp inside is broken"
+ },
+ {
+  "note_id": "N-45-0",
+  "case_id": "C-2045",
+  "text": "Warehouse says the item is out of stock, restock expected on Friday"
+ },
+ {
+  "note_id": "N-46-0",
+  "case_id": "C-2046",
+  "text": "Customer called again and is very unhappy about the whole thing"
+ },
+ {
+  "note_id": "N-48-0",
+  "case_id": "C-2048",
+  "text": "Held at depot awaiting address confirmation"
+ },
+ {
+  "note_id": "N-49-0",
+  "case_id": "C-2049",
+  "text": "Carrier reports a delay at the sorting hub"
+ },
+ {
+  "note_id": "N-51-0",
+  "case_id": "C-2051",
+  "text": "see previous"
+ },
+ {
+  "note_id": "N-52-0",
+  "case_id": "C-2052",
+  "text": "Out of stock until next week"
+ },
+ {
+  "note_id": "N-54-0",
+  "case_id": "C-2054",
+  "text": "Parcel stuck at the regional hub, carrier says two more days"
+ },
+ {
+  "note_id": "N-55-0",
+  "case_id": "C-2055",
+  "text": "Customer sent a photo, the box was crushed and the lamp inside is broken"
+ },
+ {
+  "note_id": "N-55-1",
+  "case_id": "C-2055",
+  "text": "Held at depot awaiting address confirmation"
+ },
+ {
+  "note_id": "N-57-0",
+  "case_id": "C-2057",
+  "text": "Warehouse says the item is out of stock, restock expected on Friday"
+ },
+ {
+  "note_id": "N-58-0",
+  "case_id": "C-2058",
+  "text": "Customer called again and is very unhappy about the whole thing"
+ },
+ {
+  "note_id": "N-60-0",
+  "case_id": "C-2060",
+  "text": "Held at depot awaiting address confirmation"
+ },
+ {
+  "note_id": "N-61-0",
+  "case_id": "C-2061",
+  "text": "Carrier reports a delay at the sorting hub"
+ },
+ {
+  "note_id": "N-63-0",
+  "case_id": "C-2063",
+  "text": "Customer was not home, card left at the door"
+ },
+ {
+  "note_id": "N-64-0",
+  "case_id": "C-2064",
+  "text": "Out of stock until next week"
+ },
+ {
+  "note_id": "N-66-0",
+  "case_id": "C-2066",
+  "text": "Parcel stuck at the regional hub, carrier says two more days"
+ },
+ {
+  "note_id": "N-66-1",
+  "case_id": "C-2066",
+  "text": "Please check this case when you can and call the customer back"
+ },
+ {
+  "note_id": "N-66-2",
+  "case_id": "C-2066",
+  "text": "Out of stock until next week"
+ },
+ {
+  "note_id": "N-67-0",
+  "case_id": "C-2067",
+  "text": "Customer sent a photo, the box was crushed and the lamp inside is broken"
+ },
+ {
+  "note_id": "N-69-0",
+  "case_id": "C-2069",
+  "text": "Warehouse says the item is out of stock, restock expected on Friday"
+ },
+ {
+  "note_id": "N-70-0",
+  "case_id": "C-2070",
+  "text": "Customer called again and is very unhappy about the whole thing"
+ },
+ {
+  "note_id": "N-72-0",
+  "case_id": "C-2072",
+  "text": "Held at depot awaiting address confirmation"
+ },
+ {
+  "note_id": "N-73-0",
+  "case_id": "C-2073",
+  "text": "Carrier reports a delay at the sorting hub"
+ },
+ {
+  "note_id": "N-75-0",
+  "case_id": "C-2075",
+  "text": "Customer was not home, card left at the door"
+ },
+ {
+  "note_id": "N-76-0",
+  "case_id": "C-2076",
+  "text": "Out of stock until next week"
+ },
+ {
+  "note_id": "N-78-0",
+  "case_id": "C-2078",
+  "text": "Parcel stuck at the regional hub, carrier says two more days"
+ },
+ {
+  "note_id": "N-79-0",
+  "case_id": "C-2079",
+  "text": "Customer sent a photo, the box was crushed and the lamp inside is broken"
+ },
+ {
+  "note_id": "N-81-0",
+  "case_id": "C-2081",
+  "text": "Warehouse says the item is out of stock, restock expected on Friday"
+ },
+ {
+  "note_id": "N-82-0",
+  "case_id": "C-2082",
+  "text": "Customer called again and is very unhappy about the whole thing"
+ },
+ {
+  "note_id": "N-84-0",
+  "case_id": "C-2084",
+  "text": "Held at depot awaiting address confirmation"
+ },
+ {
+  "note_id": "N-85-0",
+  "case_id": "C-2085",
+  "text": "no reply"
+ },
+ {
+  "note_id": "N-87-0",
+  "case_id": "C-2087",
+  "text": "Customer was not home, card left at the door"
+ },
+ {
+  "note_id": "N-88-0",
+  "case_id": "C-2088",
+  "text": "Out of stock until next week"
+ },
+ {
+  "note_id": "N-88-1",
+  "case_id": "C-2088",
+  "text": "Warehouse says the item is out of stock, restock expected on Friday"
+ },
+ {
+  "note_id": "N-90-0",
+  "case_id": "C-2090",
+  "text": "Parcel stuck at the regional hub, carrier says two more days"
+ },
+ {
+  "note_id": "N-91-0",
+  "case_id": "C-2091",
+  "text": "Customer sent a photo, the box was crushed and the lamp inside is broken"
+ },
+ {
+  "note_id": "N-93-0",
+  "case_id": "C-2093",
+  "text": "Warehouse says the item is out of stock, restock expected on Friday"
+ },
+ {
+  "note_id": "N-94-0",
+  "case_id": "C-2094",
+  "text": "Customer called again and is very unhappy about the whole thing"
+ },
+ {
+  "note_id": "N-96-0",
+  "case_id": "C-2096",
+  "text": "Held at depot awaiting address confirmation"
+ },
+ {
+  "note_id": "N-97-0",
+  "case_id": "C-2097",
+  "text": "Carrier reports a delay at the sorting hub"
+ },
+ {
+  "note_id": "N-99-0",
+  "case_id": "C-2099",
+  "text": "Customer was not home, card left at the door"
+ },
+ {
+  "note_id": "N-99-1",
+  "case_id": "C-2099",
+  "text": "Driver tried twice and nobody was home, parcel returned to the depot"
+ },
+ {
+  "note_id": "N-99-2",
+  "case_id": "C-2099",
+  "text": "Carrier reports a delay at the sorting hub"
+ },
+ {
+  "note_id": "N-100-0",
+  "case_id": "C-2100",
+  "text": "Out of stock until next week"
+ },
+ {
+  "note_id": "N-102-0",
+  "case_id": "C-2102",
+  "text": "see previous"
+ },
+ {
+  "note_id": "N-103-0",
+  "case_id": "C-2103",
+  "text": "Customer sent a photo, the box was crushed and the lamp inside is broken"
+ },
+ {
+  "note_id": "N-105-0",
+  "case_id": "C-2105",
+  "text": "Warehouse says the item is out of stock, restock expected on Friday"
+ },
+ {
+  "note_id": "N-106-0",
+  "case_id": "C-2106",
+  "text": "Customer called again and is very unhappy about the whole thing"
+ },
+ {
+  "note_id": "N-108-0",
+  "case_id": "C-2108",
+  "text": "Held at depot awaiting address confirmation"
+ },
+ {
+  "note_id": "N-109-0",
+  "case_id": "C-2109",
+  "text": "Carrier reports a delay at the sorting hub"
+ },
+ {
+  "note_id": "N-111-0",
+  "case_id": "C-2111",
+  "text": "Customer was not home, card left at the door"
+ },
+ {
+  "note_id": "N-112-0",
+  "case_id": "C-2112",
+  "text": "Out of stock until next week"
+ },
+ {
+  "note_id": "N-114-0",
+  "case_id": "C-2114",
+  "text": "Parcel stuck at the regional hub, carrier says two more days"
+ },
+ {
+  "note_id": "N-115-0",
+  "case_id": "C-2115",
+  "text": "Customer sent a photo, the box was crushed and the lamp inside is broken"
+ },
+ {
+  "note_id": "N-117-0",
+  "case_id": "C-2117",
+  "text": "Warehouse says the item is out of stock, restock expected on Friday"
+ },
+ {
+  "note_id": "N-118-0",
+  "case_id": "C-2118",
+  "text": "Customer called again and is very unhappy about the whole thing"
+ },
+ {
+  "note_id": "N-120-0",
+  "case_id": "C-2120",
+  "text": "Held at depot awaiting address confirmation"
+ },
+ {
+  "note_id": "N-121-0",
+  "case_id": "C-2121",
+  "text": "Carrier reports a delay at the sorting hub"
+ },
+ {
+  "note_id": "N-121-1",
+  "case_id": "C-2121",
+  "text": "Parcel stuck at the regional hub, carrier says two more days"
+ },
+ {
+  "note_id": "N-123-0",
+  "case_id": "C-2123",
+  "text": "Customer was not home, card left at the door"
+ },
+ {
+  "note_id": "N-124-0",
+  "case_id": "C-2124",
+  "text": "Out of stock until next week"
+ },
+ {
+  "note_id": "N-126-0",
+  "case_id": "C-2126",
+  "text": "Parcel stuck at the regional hub, carrier says two more days"
+ },
+ {
+  "note_id": "N-127-0",
+  "case_id": "C-2127",
+  "text": "Customer sent a photo, the box was crushed and the lamp inside is broken"
+ },
+ {
+  "note_id": "N-129-0",
+  "case_id": "C-2129",
+  "text": "Warehouse says the item is out of stock, restock expected on Friday"
+ },
+ {
+  "note_id": "N-130-0",
+  "case_id": "C-2130",
+  "text": "Customer called again and is very unhappy about the whole thing"
+ },
+ {
+  "note_id": "N-132-0",
+  "case_id": "C-2132",
+  "text": "Held at depot awaiting address confirmation"
+ },
+ {
+  "note_id": "N-132-1",
+  "case_id": "C-2132",
+  "text": "Courier could not find the flat number, address needs to be confirmed with the customer"
+ },
+ {
+  "note_id": "N-132-2",
+  "case_id": "C-2132",
+  "text": "Customer called again and is very unhappy about the whole thing"
+ },
+ {
+  "note_id": "N-133-0",
+  "case_id": "C-2133",
+  "text": "Carrier reports a delay at the sorting hub"
+ },
+ {
+  "note_id": "N-135-0",
+  "case_id": "C-2135",
+  "text": "Customer was not home, card left at the door"
+ },
+ {
+  "note_id": "N-136-0",
+  "case_id": "C-2136",
+  "text": "no reply"
+ },
+ {
+  "note_id": "N-138-0",
+  "case_id": "C-2138",
+  "text": "Parcel stuck at the regional hub, carrier says two more days"
+ },
+ {
+  "note_id": "N-139-0",
+  "case_id": "C-2139",
+  "text": "Customer sent a photo, the box was crushed and the lamp inside is broken"
+ },
+ {
+  "note_id": "N-141-0",
+  "case_id": "C-2141",
+  "text": "Warehouse says the item is out of stock, restock expected on Friday"
+ },
+ {
+  "note_id": "N-142-0",
+  "case_id": "C-2142",
+  "text": "Customer called again and is very unhappy about the whole thing"
+ },
+ {
+  "note_id": "N-144-0",
+  "case_id": "C-2144",
+  "text": "Held at depot awaiting address confirmation"
+ },
+ {
+  "note_id": "N-145-0",
+  "case_id": "C-2145",
+  "text": "Carrier reports a delay at the sorting hub"
+ },
+ {
+  "note_id": "N-147-0",
+  "case_id": "C-2147",
+  "text": "Customer was not home, card left at the door"
+ },
+ {
+  "note_id": "N-148-0",
+  "case_id": "C-2148",
+  "text": "Out of stock until next week"
+ },
+ {
+  "note_id": "N-150-0",
+  "case_id": "C-2150",
+  "text": "Parcel stuck at the regional hub, carrier says two more days"
+ },
+ {
+  "note_id": "N-151-0",
+  "case_id": "C-2151",
+  "text": "Customer sent a photo, the box was crushed and the lamp inside is broken"
+ },
+ {
+  "note_id": "N-153-0",
+  "case_id": "C-2153",
+  "text": "see previous"
+ },
+ {
+  "note_id": "N-154-0",
+  "case_id": "C-2154",
+  "text": "Customer called again and is very unhappy about the whole thing"
+ },
+ {
+  "note_id": "N-154-1",
+  "case_id": "C-2154",
+  "text": "Customer was not home, card left at the door"
+ },
+ {
+  "note_id": "N-156-0",
+  "case_id": "C-2156",
+  "text": "Held at depot awaiting address confirmation"
+ },
+ {
+  "note_id": "N-157-0",
+  "case_id": "C-2157",
+  "text": "Carrier reports a delay at the sorting hub"
+ },
+ {
+  "note_id": "N-159-0",
+  "case_id": "C-2159",
+  "text": "Customer was not home, card left at the door"
+ },
+ {
+  "note_id": "N-160-0",
+  "case_id": "C-2160",
+  "text": "Out of stock until next week"
+ },
+ {
+  "note_id": "N-162-0",
+  "case_id": "C-2162",
+  "text": "Parcel stuck at the regional hub, carrier says two more days"
+ },
+ {
+  "note_id": "N-163-0",
+  "case_id": "C-2163",
+  "text": "Customer sent a photo, the box was crushed and the lamp inside is broken"
+ },
+ {
+  "note_id": "N-165-0",
+  "case_id": "C-2165",
+  "text": "Warehouse says the item is out of stock, restock expected on Friday"
+ },
+ {
+  "note_id": "N-165-1",
+  "case_id": "C-2165",
+  "text": "Parcel arrived damaged and the box was crushed"
+ },
+ {
+  "note_id": "N-165-2",
+  "case_id": "C-2165",
+  "text": "Customer sent a photo, the box was crushed and the lamp inside is broken"
+ },
+ {
+  "note_id": "N-166-0",
+  "case_id": "C-2166",
+  "text": "Customer called again and is very unhappy about the whole thing"
+ },
+ {
+  "note_id": "N-168-0",
+  "case_id": "C-2168",
+  "text": "Held at depot awaiting address confirmation"
+ },
+ {
+  "note_id": "N-169-0",
+  "case_id": "C-2169",
+  "text": "Carrier reports a delay at the sorting hub"
+ },
+ {
+  "note_id": "N-171-0",
+  "case_id": "C-2171",
+  "text": "Customer was not home, card left at the door"
+ },
+ {
+  "note_id": "N-172-0",
+  "case_id": "C-2172",
+  "text": "Out of stock until next week"
+ },
+ {
+  "note_id": "N-174-0",
+  "case_id": "C-2174",
+  "text": "Parcel stuck at the regional hub, carrier says two more days"
+ },
+ {
+  "note_id": "N-175-0",
+  "case_id": "C-2175",
+  "text": "Customer sent a photo, the box was crushed and the lamp inside is broken"
+ },
+ {
+  "note_id": "N-177-0",
+  "case_id": "C-2177",
+  "text": "Warehouse says the item is out of stock, restock expected on Friday"
+ },
+ {
+  "note_id": "N-178-0",
+  "case_id": "C-2178",
+  "text": "Customer called again and is very unhappy about the whole thing"
+ },
+ {
+  "note_id": "N-180-0",
+  "case_id": "C-2180",
+  "text": "Held at depot awaiting address confirmation"
+ },
+ {
+  "note_id": "N-181-0",
+  "case_id": "C-2181",
+  "text": "Carrier reports a delay at the sorting hub"
+ },
+ {
+  "note_id": "N-183-0",
+  "case_id": "C-2183",
+  "text": "Customer was not home, card left at the door"
+ },
+ {
+  "note_id": "N-184-0",
+  "case_id": "C-2184",
+  "text": "Out of stock until next week"
+ },
+ {
+  "note_id": "N-186-0",
+  "case_id": "C-2186",
+  "text": "Parcel stuck at the regional hub, carrier says two more days"
+ },
+ {
+  "note_id": "N-187-0",
+  "case_id": "C-2187",
+  "text": "Customer sent a photo, the box was crushed and the lamp inside is broken"
+ },
+ {
+  "note_id": "N-187-1",
+  "case_id": "C-2187",
+  "text": "no reply"
+ },
+ {
+  "note_id": "N-189-0",
+  "case_id": "C-2189",
+  "text": "Warehouse says the item is out of stock, restock expected on Friday"
+ },
+ {
+  "note_id": "N-190-0",
+  "case_id": "C-2190",
+  "text": "Customer called again and is very unhappy about the whole thing"
+ },
+ {
+  "note_id": "N-192-0",
+  "case_id": "C-2192",
+  "text": "Held at depot awaiting address confirmation"
+ },
+ {
+  "note_id": "N-193-0",
+  "case_id": "C-2193",
+  "text": "Carrier reports a delay at the sorting hub"
+ },
+ {
+  "note_id": "N-195-0",
+  "case_id": "C-2195",
+  "text": "Customer was not home, card left at the door"
+ },
+ {
+  "note_id": "N-196-0",
+  "case_id": "C-2196",
+  "text": "Out of stock until next week"
+ },
+ {
+  "note_id": "N-198-0",
+  "case_id": "C-2198",
+  "text": "Parcel stuck at the regional hub, carrier says two more days"
+ },
+ {
+  "note_id": "N-198-1",
+  "case_id": "C-2198",
+  "text": "Please check this case when you can and call the customer back"
+ },
+ {
+  "note_id": "N-198-2",
+  "case_id": "C-2198",
+  "text": "Out of stock until next week"
+ },
+ {
+  "note_id": "N-199-0",
+  "case_id": "C-2199",
+  "text": "Customer sent a photo, the box was crushed and the lamp inside is broken"
+ },
+ {
+  "note_id": "N-201-0",
+  "case_id": "C-2201",
+  "text": "Warehouse says the item is out of stock, restock expected on Friday"
+ },
+ {
+  "note_id": "N-202-0",
+  "case_id": "C-2202",
+  "text": "Customer called again and is very unhappy about the whole thing"
+ },
+ {
+  "note_id": "N-204-0",
+  "case_id": "C-2204",
+  "text": "see previous"
+ },
+ {
+  "note_id": "N-205-0",
+  "case_id": "C-2205",
+  "text": "Carrier reports a delay at the sorting hub"
+ },
+ {
+  "note_id": "N-207-0",
+  "case_id": "C-2207",
+  "text": "Customer was not home, card left at the door"
+ },
+ {
+  "note_id": "N-208-0",
+  "case_id": "C-2208",
+  "text": "Out of stock until next week"
+ },
+ {
+  "note_id": "N-210-0",
+  "case_id": "C-2210",
+  "text": "Parcel stuck at the regional hub, carrier says two more days"
+ },
+ {
+  "note_id": "N-211-0",
+  "case_id": "C-2211",
+  "text": "Customer sent a photo, the box was crushed and the lamp inside is broken"
+ },
+ {
+  "note_id": "N-213-0",
+  "case_id": "C-2213",
+  "text": "Warehouse says the item is out of stock, restock expected on Friday"
+ },
+ {
+  "note_id": "N-214-0",
+  "case_id": "C-2214",
+  "text": "Customer called again and is very unhappy about the whole thing"
+ },
+ {
+  "note_id": "N-216-0",
+  "case_id": "C-2216",
+  "text": "Held at depot awaiting address confirmation"
+ },
+ {
+  "note_id": "N-217-0",
+  "case_id": "C-2217",
+  "text": "Carrier reports a delay at the sorting hub"
+ },
+ {
+  "note_id": "N-219-0",
+  "case_id": "C-2219",
+  "text": "Customer was not home, card left at the door"
+ },
+ {
+  "note_id": "N-220-0",
+  "case_id": "C-2220",
+  "text": "Out of stock until next week"
+ },
+ {
+  "note_id": "N-220-1",
+  "case_id": "C-2220",
+  "text": "Warehouse says the item is out of stock, restock expected on Friday"
+ },
+ {
+  "note_id": "N-222-0",
+  "case_id": "C-2222",
+  "text": "Parcel stuck at the regional hub, carrier says two more days"
+ },
+ {
+  "note_id": "N-223-0",
+  "case_id": "C-2223",
+  "text": "Customer sent a photo, the box was crushed and the lamp inside is broken"
+ },
+ {
+  "note_id": "N-225-0",
+  "case_id": "C-2225",
+  "text": "Warehouse says the item is out of stock, restock expected on Friday"
+ },
+ {
+  "note_id": "N-226-0",
+  "case_id": "C-2226",
+  "text": "Customer called again and is very unhappy about the whole thing"
+ },
+ {
+  "note_id": "N-228-0",
+  "case_id": "C-2228",
+  "text": "Held at depot awaiting address confirmation"
+ },
+ {
+  "note_id": "N-229-0",
+  "case_id": "C-2229",
+  "text": "Carrier reports a delay at the sorting hub"
+ },
+ {
+  "note_id": "N-231-0",
+  "case_id": "C-2231",
+  "text": "Customer was not home, card left at the door"
+ },
+ {
+  "note_id": "N-231-1",
+  "case_id": "C-2231",
+  "text": "Driver tried twice and nobody was home, parcel returned to the depot"
+ },
+ {
+  "note_id": "N-231-2",
+  "case_id": "C-2231",
+  "text": "Carrier reports a delay at the sorting hub"
+ },
+ {
+  "note_id": "N-232-0",
+  "case_id": "C-2232",
+  "text": "Out of stock until next week"
+ },
+ {
+  "note_id": "N-234-0",
+  "case_id": "C-2234",
+  "text": "Parcel stuck at the regional hub, carrier says two more days"
+ },
+ {
+  "note_id": "N-235-0",
+  "case_id": "C-2235",
+  "text": "Customer sent a photo, the box was crushed and the lamp inside is broken"
+ },
+ {
+  "note_id": "N-237-0",
+  "case_id": "C-2237",
+  "text": "Warehouse says the item is out of stock, restock expected on Friday"
+ },
+ {
+  "note_id": "N-238-0",
+  "case_id": "C-2238",
+  "text": "no reply"
+ },
+ {
+  "note_id": "N-240-0",
+  "case_id": "C-2240",
+  "text": "Held at depot awaiting address confirmation"
+ },
+ {
+  "note_id": "N-241-0",
+  "case_id": "C-2241",
+  "text": "Carrier reports a delay at the sorting hub"
+ },
+ {
+  "note_id": "N-243-0",
+  "case_id": "C-2243",
+  "text": "Customer was not home, card left at the door"
+ },
+ {
+  "note_id": "N-244-0",
+  "case_id": "C-2244",
+  "text": "Out of stock until next week"
+ },
+ {
+  "note_id": "N-246-0",
+  "case_id": "C-2246",
+  "text": "Parcel stuck at the regional hub, carrier says two more days"
+ },
+ {
+  "note_id": "N-247-0",
+  "case_id": "C-2247",
+  "text": "Customer sent a photo, the box was crushed and the lamp inside is broken"
+ },
+ {
+  "note_id": "N-249-0",
+  "case_id": "C-2249",
+  "text": "Warehouse says the item is out of stock, restock expected on Friday"
+ },
+ {
+  "note_id": "N-250-0",
+  "case_id": "C-2250",
+  "text": "Customer called again and is very unhappy about the whole thing"
+ },
+ {
+  "note_id": "N-252-0",
+  "case_id": "C-2252",
+  "text": "Held at depot awaiting address confirmation"
+ },
+ {
+  "note_id": "N-253-0",
+  "case_id": "C-2253",
+  "text": "Carrier reports a delay at the sorting hub"
+ },
+ {
+  "note_id": "N-253-1",
+  "case_id": "C-2253",
+  "text": "Parcel stuck at the regional hub, carrier says two more days"
+ },
+ {
+  "note_id": "N-255-0",
+  "case_id": "C-2255",
+  "text": "see previous"
+ },
+ {
+  "note_id": "N-256-0",
+  "case_id": "C-2256",
+  "text": "Out of stock until next week"
+ },
+ {
+  "note_id": "N-258-0",
+  "case_id": "C-2258",
+  "text": "Parcel stuck at the regional hub, carrier says two more days"
+ },
+ {
+  "note_id": "N-259-0",
+  "case_id": "C-2259",
+  "text": "Customer sent a photo, the box was crushed and the lamp inside is broken"
+ },
+ {
+  "note_id": "N-261-0",
+  "case_id": "C-2261",
+  "text": "Warehouse says the item is out of stock, restock expected on Friday"
+ },
+ {
+  "note_id": "N-262-0",
+  "case_id": "C-2262",
+  "text": "Customer called again and is very unhappy about the whole thing"
+ },
+ {
+  "note_id": "N-264-0",
+  "case_id": "C-2264",
+  "text": "Held at depot awaiting address confirmation"
+ },
+ {
+  "note_id": "N-264-1",
+  "case_id": "C-2264",
+  "text": "Courier could not find the flat number, address needs to be confirmed with the customer"
+ },
+ {
+  "note_id": "N-264-2",
+  "case_id": "C-2264",
+  "text": "Customer called again and is very unhappy about the whole thing"
+ },
+ {
+  "note_id": "N-265-0",
+  "case_id": "C-2265",
+  "text": "Carrier reports a delay at the sorting hub"
+ },
+ {
+  "note_id": "N-267-0",
+  "case_id": "C-2267",
+  "text": "Customer was not home, card left at the door"
+ },
+ {
+  "note_id": "N-268-0",
+  "case_id": "C-2268",
+  "text": "Out of stock until next week"
+ },
+ {
+  "note_id": "N-270-0",
+  "case_id": "C-2270",
+  "text": "Parcel stuck at the regional hub, carrier says two more days"
+ },
+ {
+  "note_id": "N-271-0",
+  "case_id": "C-2271",
+  "text": "Customer sent a photo, the box was crushed and the lamp inside is broken"
+ },
+ {
+  "note_id": "N-273-0",
+  "case_id": "C-2273",
+  "text": "Warehouse says the item is out of stock, restock expected on Friday"
+ },
+ {
+  "note_id": "N-274-0",
+  "case_id": "C-2274",
+  "text": "Customer called again and is very unhappy about the whole thing"
+ },
+ {
+  "note_id": "N-276-0",
+  "case_id": "C-2276",
+  "text": "Held at depot awaiting address confirmation"
+ },
+ {
+  "note_id": "N-277-0",
+  "case_id": "C-2277",
+  "text": "Carrier reports a delay at the sorting hub"
+ },
+ {
+  "note_id": "N-279-0",
+  "case_id": "C-2279",
+  "text": "Customer was not home, card left at the door"
+ },
+ {
+  "note_id": "N-280-0",
+  "case_id": "C-2280",
+  "text": "Out of stock until next week"
+ },
+ {
+  "note_id": "N-282-0",
+  "case_id": "C-2282",
+  "text": "Parcel stuck at the regional hub, carrier says two more days"
+ },
+ {
+  "note_id": "N-283-0",
+  "case_id": "C-2283",
+  "text": "Customer sent a photo, the box was crushed and the lamp inside is broken"
+ },
+ {
+  "note_id": "N-285-0",
+  "case_id": "C-2285",
+  "text": "Warehouse says the item is out of stock, restock expected on Friday"
+ },
+ {
+  "note_id": "N-286-0",
+  "case_id": "C-2286",
+  "text": "Customer called again and is very unhappy about the whole thing"
+ },
+ {
+  "note_id": "N-286-1",
+  "case_id": "C-2286",
+  "text": "Customer was not home, card left at the door"
+ },
+ {
+  "note_id": "N-288-0",
+  "case_id": "C-2288",
+  "text": "Held at depot awaiting address confirmation"
+ },
+ {
+  "note_id": "N-289-0",
+  "case_id": "C-2289",
+  "text": "no reply"
+ },
+ {
+  "note_id": "N-291-0",
+  "case_id": "C-2291",
+  "text": "Customer was not home, card left at the door"
+ },
+ {
+  "note_id": "N-292-0",
+  "case_id": "C-2292",
+  "text": "Out of stock until next week"
+ },
+ {
+  "note_id": "N-294-0",
+  "case_id": "C-2294",
+  "text": "Parcel stuck at the regional hub, carrier says two more days"
+ },
+ {
+  "note_id": "N-295-0",
+  "case_id": "C-2295",
+  "text": "Customer sent a photo, the box was crushed and the lamp inside is broken"
+ },
+ {
+  "note_id": "N-297-0",
+  "case_id": "C-2297",
+  "text": "Warehouse says the item is out of stock, restock expected on Friday"
+ },
+ {
+  "note_id": "N-297-1",
+  "case_id": "C-2297",
+  "text": "Parcel arrived damaged and the box was crushed"
+ },
+ {
+  "note_id": "N-297-2",
+  "case_id": "C-2297",
+  "text": "Customer sent a photo, the box was crushed and the lamp inside is broken"
+ },
+ {
+  "note_id": "N-298-0",
+  "case_id": "C-2298",
+  "text": "Customer called again and is very unhappy about the whole thing"
+ },
+ {
+  "note_id": "N-300-0",
+  "case_id": "C-2300",
+  "text": "Held at depot awaiting address confirmation"
+ },
+ {
+  "note_id": "N-301-0",
+  "case_id": "C-2301",
+  "text": "Carrier reports a delay at the sorting hub"
+ },
+ {
+  "note_id": "N-303-0",
+  "case_id": "C-2303",
+  "text": "Customer was not home, card left at the door"
+ },
+ {
+  "note_id": "N-304-0",
+  "case_id": "C-2304",
+  "text": "Out of stock until next week"
+ },
+ {
+  "note_id": "N-306-0",
+  "case_id": "C-2306",
+  "text": "see previous"
+ },
+ {
+  "note_id": "N-307-0",
+  "case_id": "C-2307",
+  "text": "Customer sent a photo, the box was crushed and the lamp inside is broken"
+ },
+ {
+  "note_id": "N-309-0",
+  "case_id": "C-2309",
+  "text": "Warehouse says the item is out of stock, restock expected on Friday"
+ },
+ {
+  "note_id": "N-310-0",
+  "case_id": "C-2310",
+  "text": "Customer called again and is very unhappy about the whole thing"
+ },
+ {
+  "note_id": "N-312-0",
+  "case_id": "C-2312",
+  "text": "Held at depot awaiting address confirmation"
+ },
+ {
+  "note_id": "N-313-0",
+  "case_id": "C-2313",
+  "text": "Carrier reports a delay at the sorting hub"
+ },
+ {
+  "note_id": "N-315-0",
+  "case_id": "C-2315",
+  "text": "Customer was not home, card left at the door"
+ },
+ {
+  "note_id": "N-316-0",
+  "case_id": "C-2316",
+  "text": "Out of stock until next week"
+ },
+ {
+  "note_id": "N-318-0",
+  "case_id": "C-2318",
+  "text": "Parcel stuck at the regional hub, carrier says two more days"
+ },
+ {
+  "note_id": "N-319-0",
+  "case_id": "C-2319",
+  "text": "Customer sent a photo, the box was crushed and the lamp inside is broken"
+ },
+ {
+  "note_id": "N-319-1",
+  "case_id": "C-2319",
+  "text": "Held at depot awaiting address confirmation"
+ },
+ {
+  "note_id": "N-321-0",
+  "case_id": "C-2321",
+  "text": "Warehouse says the item is out of stock, restock expected on Friday"
+ },
+ {
+  "note_id": "N-322-0",
+  "case_id": "C-2322",
+  "text": "Customer called again and is very unhappy about the whole thing"
+ },
+ {
+  "note_id": "N-324-0",
+  "case_id": "C-2324",
+  "text": "Held at depot awaiting address confirmation"
+ },
+ {
+  "note_id": "N-325-0",
+  "case_id": "C-2325",
+  "text": "Carrier reports a delay at the sorting hub"
+ },
+ {
+  "note_id": "N-327-0",
+  "case_id": "C-2327",
+  "text": "Customer was not home, card left at the door"
+ },
+ {
+  "note_id": "N-328-0",
+  "case_id": "C-2328",
+  "text": "Out of stock until next week"
+ },
+ {
+  "note_id": "N-330-0",
+  "case_id": "C-2330",
+  "text": "Parcel stuck at the regional hub, carrier says two more days"
+ },
+ {
+  "note_id": "N-330-1",
+  "case_id": "C-2330",
+  "text": "Please check this case when you can and call the customer back"
+ },
+ {
+  "note_id": "N-330-2",
+  "case_id": "C-2330",
+  "text": "Out of stock until next week"
+ },
+ {
+  "note_id": "N-331-0",
+  "case_id": "C-2331",
+  "text": "Customer sent a photo, the box was crushed and the lamp inside is broken"
+ },
+ {
+  "note_id": "N-333-0",
+  "case_id": "C-2333",
+  "text": "Warehouse says the item is out of stock, restock expected on Friday"
+ },
+ {
+  "note_id": "N-334-0",
+  "case_id": "C-2334",
+  "text": "Customer called again and is very unhappy about the whole thing"
+ },
+ {
+  "note_id": "N-336-0",
+  "case_id": "C-2336",
+  "text": "Held at depot awaiting address confirmation"
+ },
+ {
+  "note_id": "N-337-0",
+  "case_id": "C-2337",
+  "text": "Carrier reports a delay at the sorting hub"
+ },
+ {
+  "note_id": "N-339-0",
+  "case_id": "C-2339",
+  "text": "Customer was not home, card left at the door"
+ },
+ {
+  "note_id": "N-340-0",
+  "case_id": "C-2340",
+  "text": "no reply"
+ },
+ {
+  "note_id": "N-342-0",
+  "case_id": "C-2342",
+  "text": "Parcel stuck at the regional hub, carrier says two more days"
+ },
+ {
+  "note_id": "N-343-0",
+  "case_id": "C-2343",
+  "text": "Customer sent a photo, the box was crushed and the lamp inside is broken"
+ },
+ {
+  "note_id": "N-345-0",
+  "case_id": "C-2345",
+  "text": "Warehouse says the item is out of stock, restock expected on Friday"
+ },
+ {
+  "note_id": "N-346-0",
+  "case_id": "C-2346",
+  "text": "Customer called again and is very unhappy about the whole thing"
+ },
+ {
+  "note_id": "N-348-0",
+  "case_id": "C-2348",
+  "text": "Held at depot awaiting address confirmation"
+ },
+ {
+  "note_id": "N-349-0",
+  "case_id": "C-2349",
+  "text": "Carrier reports a delay at the sorting hub"
+ },
+ {
+  "note_id": "N-351-0",
+  "case_id": "C-2351",
+  "text": "Customer was not home, card left at the door"
+ },
+ {
+  "note_id": "N-352-0",
+  "case_id": "C-2352",
+  "text": "Out of stock until next week"
+ },
+ {
+  "note_id": "N-352-1",
+  "case_id": "C-2352",
+  "text": "Warehouse says the item is out of stock, restock expected on Friday"
+ },
+ {
+  "note_id": "N-354-0",
+  "case_id": "C-2354",
+  "text": "Parcel stuck at the regional hub, carrier says two more days"
+ },
+ {
+  "note_id": "N-355-0",
+  "case_id": "C-2355",
+  "text": "Customer sent a photo, the box was crushed and the lamp inside is broken"
+ },
+ {
+  "note_id": "N-357-0",
+  "case_id": "C-2357",
+  "text": "see previous"
+ },
+ {
+  "note_id": "N-358-0",
+  "case_id": "C-2358",
+  "text": "Customer called again and is very unhappy about the whole thing"
+ },
+ {
+  "note_id": "N-360-0",
+  "case_id": "C-2360",
+  "text": "Held at depot awaiting address confirmation"
+ },
+ {
+  "note_id": "N-361-0",
+  "case_id": "C-2361",
+  "text": "Carrier reports a delay at the sorting hub"
+ },
+ {
+  "note_id": "N-363-0",
+  "case_id": "C-2363",
+  "text": "Customer was not home, card left at the door"
+ },
+ {
+  "note_id": "N-363-1",
+  "case_id": "C-2363",
+  "text": "Driver tried twice and nobody was home, parcel returned to the depot"
+ },
+ {
+  "note_id": "N-363-2",
+  "case_id": "C-2363",
+  "text": "Carrier reports a delay at the sorting hub"
+ },
+ {
+  "note_id": "N-364-0",
+  "case_id": "C-2364",
+  "text": "Out of stock until next week"
+ },
+ {
+  "note_id": "N-366-0",
+  "case_id": "C-2366",
+  "text": "Parcel stuck at the regional hub, carrier says two more days"
+ },
+ {
+  "note_id": "N-367-0",
+  "case_id": "C-2367",
+  "text": "Customer sent a photo, the box was crushed and the lamp inside is broken"
+ },
+ {
+  "note_id": "N-369-0",
+  "case_id": "C-2369",
+  "text": "Warehouse says the item is out of stock, restock expected on Friday"
+ },
+ {
+  "note_id": "N-370-0",
+  "case_id": "C-2370",
+  "text": "Customer called again and is very unhappy about the whole thing"
+ },
+ {
+  "note_id": "N-372-0",
+  "case_id": "C-2372",
+  "text": "Held at depot awaiting address confirmation"
+ },
+ {
+  "note_id": "N-373-0",
+  "case_id": "C-2373",
+  "text": "Carrier reports a delay at the sorting hub"
+ },
+ {
+  "note_id": "N-375-0",
+  "case_id": "C-2375",
+  "text": "Customer was not home, card left at the door"
+ },
+ {
+  "note_id": "N-376-0",
+  "case_id": "C-2376",
+  "text": "Out of stock until next week"
+ },
+ {
+  "note_id": "N-378-0",
+  "case_id": "C-2378",
+  "text": "Parcel stuck at the regional hub, carrier says two more days"
+ },
+ {
+  "note_id": "N-379-0",
+  "case_id": "C-2379",
+  "text": "Customer sent a photo, the box was crushed and the lamp inside is broken"
+ },
+ {
+  "note_id": "N-381-0",
+  "case_id": "C-2381",
+  "text": "Warehouse says the item is out of stock, restock expected on Friday"
+ },
+ {
+  "note_id": "N-382-0",
+  "case_id": "C-2382",
+  "text": "Customer called again and is very unhappy about the whole thing"
+ },
+ {
+  "note_id": "N-384-0",
+  "case_id": "C-2384",
+  "text": "Held at depot awaiting address confirmation"
+ },
+ {
+  "note_id": "N-385-0",
+  "case_id": "C-2385",
+  "text": "Carrier reports a delay at the sorting hub"
+ },
+ {
+  "note_id": "N-385-1",
+  "case_id": "C-2385",
+  "text": "Parcel stuck at the regional hub, carrier says two more days"
+ },
+ {
+  "note_id": "N-387-0",
+  "case_id": "C-2387",
+  "text": "Customer was not home, card left at the door"
+ },
+ {
+  "note_id": "N-388-0",
+  "case_id": "C-2388",
+  "text": "Out of stock until next week"
+ },
+ {
+  "note_id": "N-390-0",
+  "case_id": "C-2390",
+  "text": "Parcel stuck at the regional hub, carrier says two more days"
+ },
+ {
+  "note_id": "N-391-0",
+  "case_id": "C-2391",
+  "text": "no reply"
+ },
+ {
+  "note_id": "N-393-0",
+  "case_id": "C-2393",
+  "text": "Warehouse says the item is out of stock, restock expected on Friday"
+ },
+ {
+  "note_id": "N-394-0",
+  "case_id": "C-2394",
+  "text": "Customer called again and is very unhappy about the whole thing"
+ },
+ {
+  "note_id": "N-396-0",
+  "case_id": "C-2396",
+  "text": "Held at depot awaiting address confirmation"
+ },
+ {
+  "note_id": "N-396-1",
+  "case_id": "C-2396",
+  "text": "Courier could not find the flat number, address needs to be confirmed with the customer"
+ },
+ {
+  "note_id": "N-396-2",
+  "case_id": "C-2396",
+  "text": "Customer called again and is very unhappy about the whole thing"
+ },
+ {
+  "note_id": "N-397-0",
+  "case_id": "C-2397",
+  "text": "Carrier reports a delay at the sorting hub"
+ },
+ {
+  "note_id": "N-399-0",
+  "case_id": "C-2399",
+  "text": "Customer was not home, card left at the door"
+ },
+ {
+  "note_id": "N-X0",
+  "case_id": "C-9000",
+  "text": "Held at depot awaiting address confirmation"
+ },
+ {
+  "note_id": "N-X1",
+  "case_id": "C-9001",
+  "text": "Carrier reports a delay at the sorting hub"
+ },
+ {
+  "note_id": "N-X2",
+  "case_id": "C-9002",
+  "text": "Parcel arrived damaged and the box was crushed"
+ },
+ {
+  "note_id": "N-X3",
+  "case_id": "C-9003",
+  "text": "Customer was not home, card left at the door"
+ },
+ {
+  "note_id": "N-E1",
+  "case_id": "C-2001",
+  "text": "   "
+ },
+ {
+  "note_id": "N-E2",
+  "case_id": "",
+  "text": "Parcel arrived damaged and the box was crushed"
+ }
+]

@@ -1,0 +1,40 @@
+# What we ASSUME about each candidate provider. None of it is measured here, and none of it is a
+# quote. Every line marked "asserted" is what a vendor says (a questionnaire, a price page) and
+# nobody has checked. Before a real decision, copy the current facts from each vendor's own pages
+# and contracts, and change as_of to the date you checked. The Workbench measures quality,
+# grounding and abstention itself (provider_compare.py); it cannot measure the rest.
+as_of = "2026-11-13"
+
+# What the client needs, written before anyone looks at a result. A candidate must pass all of it.
+[requirements]
+min_structural_validity = 0.9    # replies with the right shape, out of all calls
+min_grounded = 1.0               # of the answers given, every quote must be in the note
+min_abstention_correct = 0.9     # stops when it should, answers when it should
+data_region = "eu"               # customer notes may hold names and addresses
+max_retention_days = 0           # no storage of prompts at the provider
+allow_training_on_inputs = false
+
+[providers.incumbent]
+model = "claude-haiku-5-5"
+# SIMULATED seconds per call. The simulated model answers about 25 times faster than a real one.
+simulated_seconds_per_call = 0.04
+requests_per_minute = 6000       # asserted
+data_region = "eu"               # asserted
+retention_days = 0               # asserted
+training_on_inputs = false       # asserted
+
+[providers.northwind-lite]
+model = "northwind-lite"
+simulated_seconds_per_call = 0.02
+requests_per_minute = 12000      # asserted
+data_region = "eu"               # asserted
+retention_days = 0               # asserted
+training_on_inputs = false       # asserted
+
+[providers.northwind-pro]
+model = "northwind-pro"
+simulated_seconds_per_call = 0.10
+requests_per_minute = 1200       # asserted
+data_region = "us"               # asserted
+retention_days = 30              # asserted
+training_on_inputs = false       # asserted

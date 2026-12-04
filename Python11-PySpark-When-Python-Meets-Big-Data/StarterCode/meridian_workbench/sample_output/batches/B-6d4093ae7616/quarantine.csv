@@ -1,0 +1,4 @@
+source,row_number,category,reason,raw
+cases.csv,3,CONTRACT,case_id: String should match pattern '^C-\d{4}$',"{'case_id': 'C-12', 'order_id': 'O-6002', 'order_status': 'SHIPPED', 'promised_date': '2025-03-08'}"
+cases.csv,4,CONTRACT,promised_date: must be between 2020-01-01 and 2035-12-31,"{'case_id': 'C-4003', 'order_id': 'O-6003', 'order_status': 'PROCESSING', 'promised_date': '1999-12-31'}"
+cases.csv,5,MALFORMED,promised_date '07/03/2025' is not YYYY-MM-DD,"{'case_id': 'C-4004', 'order_id': 'O-6004', 'order_status': 'SHIPPED', 'promised_date': '07/03/2025'}"

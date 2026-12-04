@@ -1,0 +1,9 @@
+[
+  {"note_id": "N-11", "case_id": "C-3001", "text": "Held at depot awaiting address confirmation"},
+  {"note_id": "N-12", "case_id": "C-3001", "text": "  customer called, still not delivered  "},
+  {"note_id": "N-13", "case_id": "C-3004", "text": "see previous"},
+  {"note_id": "N-14", "case_id": "C-3010", "text": ""},
+  {"note_id": "", "case_id": "C-3007", "text": "Out of stock until next week"},
+  {"note_id": "N-16", "case_id": "C-3007", "text": "Out of stock until next week"},
+  {"note_id": "N-17", "case_id": "C-3015", "text": "box\tcrushed  on arrival"}
+]
