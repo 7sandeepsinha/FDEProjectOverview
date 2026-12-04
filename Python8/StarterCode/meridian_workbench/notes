@@ -1,0 +1,73 @@
+Why contract change is important -
+
+Traceback (most recent call last):
+  File "<frozen runpy>", line 203, in _run_module_as_main
+  File "<frozen runpy>", line 88, in _run_code
+  File "/Users/7sandeepsinha/Documents/Work/Projects/Scaler_Practice/FDECourse/Python8/StarterCode/meridian_workbench/src/meridian_workbench/bench.py", line 92, in <module>
+    raise SystemExit(main())
+                     ~~~~^^
+  File "/Users/7sandeepsinha/Documents/Work/Projects/Scaler_Practice/FDECourse/Python8/StarterCode/meridian_workbench/src/meridian_workbench/bench.py", line 77, in main
+    summary, seconds = time_it(lambda: run_once(args.data, args.mode, args.out, **changes))
+                       ~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/7sandeepsinha/Documents/Work/Projects/Scaler_Practice/FDECourse/Python8/StarterCode/meridian_workbench/src/meridian_workbench/measure.py", line 6, in time_it
+    result = work()                           # run the job once
+  File "/Users/7sandeepsinha/Documents/Work/Projects/Scaler_Practice/FDECourse/Python8/StarterCode/meridian_workbench/src/meridian_workbench/bench.py", line 77, in <lambda>
+    summary, seconds = time_it(lambda: run_once(args.data, args.mode, args.out, **changes))
+                                       ~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/7sandeepsinha/Documents/Work/Projects/Scaler_Practice/FDECourse/Python8/StarterCode/meridian_workbench/src/meridian_workbench/bench.py", line 32, in run_once
+    run_batch(data, settings, demo_model) if mode == "live" else run_batch(data, settings)
+    ~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/7sandeepsinha/Documents/Work/Projects/Scaler_Practice/FDECourse/Python8/StarterCode/meridian_workbench/src/meridian_workbench/pipeline.py", line 208, in run_batch
+    intake = run_intake(data_dir, settings, out_dir, logger)
+  File "/Users/7sandeepsinha/Documents/Work/Projects/Scaler_Practice/FDECourse/Python8/StarterCode/meridian_workbench/src/meridian_workbench/pipeline.py", line 70, in run_intake
+    check_quality(ledger, settings.max_quarantine_share)
+    ~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/7sandeepsinha/Documents/Work/Projects/Scaler_Practice/FDECourse/Python8/StarterCode/meridian_workbench/src/meridian_workbench/reconcile.py", line 62, in check_quality
+    raise QualityGateFailed(
+    ...<2 lines>...
+    )
+meridian_workbench.errors.QualityGateFailed: cases.csv: 15051 of 20000 rows (75%) were quarantined; the limit is 5%
+
+
+
+
+You help a support team triage delivery problems. Read the note and return ONE JSON object and nothing else.
+Keys:
+  issue_family: one of ADDRESS_CONFIRMATION, FAILED_DELIVERY_ATTEMPT, STOCK_SHORTAGE, CARRIER_DELAY, DAMAGED_IN_TRANSIT, or null
+  summary: one sentence that uses only facts stated in the note, or null
+  evidence_span: an exact quote copied from the note that supports issue_family, or null
+  source_note_id: the note id, exactly: N-27
+  review_required: true if you are unsure or more than one family fits
+If the note does not say what the problem is, set issue_family, summary and evidence_span to null and review_required to true. Do not guess.
+Note: Parcel arrived damaged and the box was crushed
+
+LIVE
+  ncalls  tottime  percall  cumtime  percall filename:lineno(function)
+        1    0.004    0.004    2.766    2.766 /Users/7sandeepsinha/Documents/Work/Projects/Scaler_Practice/FDECourse/Python8/StarterCode/meridian_workbench/src/meridian_workbench/bench.py:22(run_once)
+            1    0.001    0.001    2.761    2.761 /Users/7sandeepsinha/Documents/Work/Projects/Scaler_Practice/FDECourse/Python8/StarterCode/meridian_workbench/src/meridian_workbench/pipeline.py:182(run_batch)
+     1572    0.002    0.000    0.570    0.000 /Users/7sandeepsinha/Documents/Work/Projects/Scaler_Practice/FDECourse/Python8/StarterCode/meridian_workbench/src/meridian_workbench/fileio.py:15(read_json)
+
+RECORDED
+   ncalls  tottime  percall  cumtime  percall filename:lineno(function)
+        1    0.004    0.004    1.142    1.142 /Users/7sandeepsinha/Documents/Work/Projects/Scaler_Practice/FDECourse/Python8/StarterCode/meridian_workbench/src/meridian_workbench/bench.py:22(run_once)
+        1    0.001    0.001    1.137    1.137 /Users/7sandeepsinha/Documents/Work/Projects/Scaler_Practice/FDECourse/Python8/StarterCode/meridian_workbench/src/meridian_workbench/pipeline.py:182(run_batch)
+
+ncalls -how many times function was called
+tottime - total time spent only in the function lines itself -
+
+funA():
+    l1
+    l2
+    l3
+    funB()
+    l4
+    l5
+
+tottime - l1 + l2 + l3 + l4 + l5
+
+
+percall - tottime/ncalls
+cumtime - total its own lines + function calls
+funA = l1 + l2 + l3 + l4 + l5 + funB()
+
+percall - cumtime/ncalls

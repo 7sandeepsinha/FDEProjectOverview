@@ -1,0 +1,142 @@
+{
+  "abstention_correct": {
+    "correct": 9,
+    "of": 10,
+    "share": 0.9
+  },
+  "cases_evaluated": 10,
+  "category_correct": {
+    "correct": 7,
+    "of": 7,
+    "share": 1.0
+  },
+  "eval_set_version": "eval-6fb4ed4a",
+  "grounded": {
+    "correct": 7,
+    "of": 7,
+    "share": 1.0
+  },
+  "invalid_reasons": {
+    "quote_not_in_note": 1
+  },
+  "mode": "recorded",
+  "model": "claude-haiku-5-5",
+  "prompt_version": "v2",
+  "rows": [
+    {
+      "abstained": false,
+      "family_ok": true,
+      "golden_id": "G-01",
+      "grounded": true,
+      "invalid_reason": null,
+      "kind": "CLEAR",
+      "should_abstain": false,
+      "status": "OK",
+      "valid_shape": true
+    },
+    {
+      "abstained": false,
+      "family_ok": true,
+      "golden_id": "G-02",
+      "grounded": true,
+      "invalid_reason": null,
+      "kind": "CLEAR",
+      "should_abstain": false,
+      "status": "OK",
+      "valid_shape": true
+    },
+    {
+      "abstained": true,
+      "family_ok": false,
+      "golden_id": "G-03",
+      "grounded": false,
+      "invalid_reason": null,
+      "kind": "ABSTAIN",
+      "should_abstain": true,
+      "status": "ABSTAINED",
+      "valid_shape": true
+    },
+    {
+      "abstained": false,
+      "family_ok": true,
+      "golden_id": "G-06",
+      "grounded": true,
+      "invalid_reason": null,
+      "kind": "CLEAR",
+      "should_abstain": false,
+      "status": "OK",
+      "valid_shape": true
+    },
+    {
+      "abstained": false,
+      "family_ok": true,
+      "golden_id": "G-07",
+      "grounded": true,
+      "invalid_reason": null,
+      "kind": "CLEAR",
+      "should_abstain": false,
+      "status": "OK",
+      "valid_shape": true
+    },
+    {
+      "abstained": false,
+      "family_ok": true,
+      "golden_id": "G-08",
+      "grounded": true,
+      "invalid_reason": null,
+      "kind": "AMBIGUOUS",
+      "should_abstain": false,
+      "status": "OK",
+      "valid_shape": true
+    },
+    {
+      "abstained": false,
+      "family_ok": false,
+      "golden_id": "G-09",
+      "grounded": false,
+      "invalid_reason": "quote_not_in_note",
+      "kind": "INSUFFICIENT",
+      "should_abstain": true,
+      "status": "INVALID_REPLY",
+      "valid_shape": false
+    },
+    {
+      "abstained": false,
+      "family_ok": true,
+      "golden_id": "G-10",
+      "grounded": true,
+      "invalid_reason": null,
+      "kind": "CLEAR",
+      "should_abstain": false,
+      "status": "OK",
+      "valid_shape": true
+    },
+    {
+      "abstained": false,
+      "family_ok": true,
+      "golden_id": "G-11",
+      "grounded": true,
+      "invalid_reason": null,
+      "kind": "AMBIGUOUS",
+      "should_abstain": false,
+      "status": "OK",
+      "valid_shape": true
+    },
+    {
+      "abstained": true,
+      "family_ok": false,
+      "golden_id": "G-12",
+      "grounded": false,
+      "invalid_reason": null,
+      "kind": "INSUFFICIENT",
+      "should_abstain": true,
+      "status": "ABSTAINED",
+      "valid_shape": true
+    }
+  ],
+  "structural_validity": {
+    "correct": 9,
+    "of": 10,
+    "share": 0.9
+  }
+}
